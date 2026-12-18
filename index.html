@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -17,7 +18,7 @@ body {
   margin: 0;
   font-family: Arial, "Malgun Gothic", sans-serif;
   color: var(--ink);
-  background: linear-gradient(135deg, #fff4f8, #f0f5ff, #f3fff6);
+  background: linear-gradient(135deg,#fff4f8,#f0f5ff,#f3fff6);
 }
 header {
   max-width: 1100px;
@@ -30,15 +31,8 @@ header {
   gap: 15px;
 }
 .logo { font-size: 1.5rem; font-weight: 900; }
-nav { display: flex; gap: 20px; flex-wrap: wrap; }
-nav a {
-  color: var(--ink);
-  text-decoration: none;
-  font-weight: bold;
-}
-.account-buttons { display: flex; gap: 10px; align-items: center; }
+.account-buttons { display: flex; gap: 10px; }
 .account-buttons a {
-  display: inline-block;
   padding: 10px 17px;
   border-radius: 12px;
   text-decoration: none;
@@ -127,33 +121,58 @@ footer {
     <a href="#" class="signup-btn">회원가입</a>
   </div>
 </header>
+
 <main>
   <section class="hero">
     <p class="hero-mark">ez Super Lab</p>
     <span class="sparkle">✨ 누구나 환영해요!</span>
   </section>
+
   <h2 class="section-title">즐겁게 둘러보세요!</h2>
-  <section class="cards" aria-label="홈페이지 콘텐츠">
+
+  <section class="cards">
     <a class="card pink" id="fun" href="#fun">
       <div class="emoji">🧩</div>
       <h3>이지숫자퍼즐</h3>
       <p>재미있는 숫자 퍼즐 공간! 준비중입니다.</p>
     </a>
+
     <a class="card blue" id="gallery" href="#gallery">
       <div class="emoji">🛍️</div>
       <h3>이지구매</h3>
       <p>즐거운 쇼핑 공간! 준비중입니다.</p>
     </a>
+
     <a class="card green" id="ideas" href="#ideas">
       <div class="emoji">💡</div>
-      <h3>이지가입 · 이지검색</h3>
-      <p>새로운 기능을 준비하고 있어요!</p>
+      <h3>이지가입</h3>
+      <p>회원가입을 간편하게! 준비중입니다.</p>
+    </a>
+
+    <a class="card pink" id="board" href="#board">
+      <div class="emoji">📋</div>
+      <h3>이지보드</h3>
+      <p>글만 쓴다면 이지게임 게임으로 전환! 준비중입니다.</p>
+    </a>
+
+    <a class="card blue" id="game" href="#game">
+      <div class="emoji">🎮</div>
+      <h3>이지게임</h3>
+      <p>이지보드 퀴즈를 게임으로 변환! 준비중입니다.</p>
+    </a>
+
+    <a class="card green" id="debate" href="#debate">
+      <div class="emoji">💬</div>
+      <h3>이지토론</h3>
+      <p>다양한 주제로 의견을 나눠보세요! 준비중입니다.</p>
     </a>
   </section>
+
   <div class="notice">
     새로운 콘텐츠가 조금씩 추가될 예정이에요. 방문해 줘서 고마워요! 💖
   </div>
 </main>
+
 <footer>© 2026 ez Super Lab · Thanks for visiting!</footer>
 </body>
 </html>
